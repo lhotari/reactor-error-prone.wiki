@@ -1,4 +1,4 @@
 = Bug Patterns
 
-* <<ReactiveStreamsPublisherReturnValueIgnored#>>
-* <<ReactorInnerPublisherIgnored#>>
+* link:ReactiveStreamsPublisherReturnValueIgnored
+* link:ReactorInnerPublisherIgnored
