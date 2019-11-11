@@ -1,3 +1,7 @@
+= Usage
+
+* see link:../..#usage[README]
+
 = Bug Patterns
 
 * link:ReactiveStreamsPublisherReturnValueIgnored[]
