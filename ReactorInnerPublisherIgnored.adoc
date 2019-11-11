@@ -1,0 +1,15 @@
+= `ReactorInnerPublisherIgnored`
+
+Catches issues where `.then()` is called on a type of `Flux<Flux<?>>` or `Mono<Mono<?>>`. Generally this indicates an error since the "inner publishers" will never get executed since nothing will subscribe to them.
+
+Here's an example of such invalid code:
+```
+Flux.range(1, 10)
+  .map(n ->
+    Flux.range(1, n * n)
+        .doOnNext(i -> System.out.println("NEVER PRINTED:" + n + " - " + i)))
+        .then()
+        .subscribe();
+```
+
+The same rule is used for `then`, `thenEmpty`, `thenMany`, `thenReturn` and `and` methods.
