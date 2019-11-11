@@ -1,6 +1,6 @@
 = Usage
 
-* see link:../..#usage[README]
+* see https://github.com/lhotari/reactor-error-prone#usage[README]
 
 = Bug Patterns
 
