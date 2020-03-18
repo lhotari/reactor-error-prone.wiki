@@ -1,0 +1,13 @@
+= `ReactorStepVerifierReturnValueIgnored`
+
+Catches issues where a Reactor StepVerifier / StepVerifier.LastStep return value is ignored.
+
+The https://projectreactor.io/docs/core/release/reference/index.html#_testing_a_scenario_with_stepverifier[Reactor reference guide has this notice] about the importance of calling `verify` (or one of the `verify*` methods):
+
+IMPORTANT: Remember the `verify()` step, which triggers the verification. To
+help, the API includes a few shortcut methods that combine the terminal expectations with
+a call to `verify()`: `verifyComplete()`, `verifyError()`, `verifyErrorMessage(String)`,
+and others.
+
+The check will warn about violations of this guideline.
+

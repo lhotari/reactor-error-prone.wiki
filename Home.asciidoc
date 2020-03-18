@@ -6,3 +6,4 @@
 
 * link:ReactiveStreamsPublisherReturnValueIgnored[]
 * link:ReactorInnerPublisherIgnored[]
+* link:ReactorStepVerifierReturnValueIgnored[]
